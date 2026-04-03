@@ -1,0 +1,31 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ===== Virtual environment =====
+venv/
+.venv/
+env/
+
+# ===== Environment variables =====
+.env
+.env.*
+
+# ===== Django =====
+db.sqlite3
+staticfiles/
+media/
+
+# ===== Logs =====
+*.log
+
+# ===== IDE =====
+.vscode/
+.idea/
+
+# ===== PDF =====
+Do_an_2.pdf
+
+# ===== model =====
+model/

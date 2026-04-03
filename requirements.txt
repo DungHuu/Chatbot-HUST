@@ -1,0 +1,10 @@
+pymongo
+langchain-docling
+langchain-core
+langchain-huggingface
+langchain
+sentence-transformers
+langchain_community
+FlagEmbedding
+google-generativeai
+streamlit
